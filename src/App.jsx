@@ -30,7 +30,9 @@ const DEFAULT_CARDS = [
 export default function App() {
   const [cards, setCards] = useState(() => {
     const saved = localStorage.getItem(STORAGE_KEY);
-    return saved ? JSON.parse(saved) : DEFAULT_CARDS;
+    if (!saved) return DEFAULT_CARDS;
+    const parsed = JSON.parse(saved);
+    return parsed.length > 0 ? parsed : DEFAULT_CARDS;
   });
 
   const [subject, setSubject] = useState('DBMS');
@@ -80,13 +82,21 @@ export default function App() {
   return (
     <div className="container">
       <header className="header">
-        <div>
+        <div className="header-title">
           <h1>StudyPulse</h1>
           <p>Interactive Flashcard & Spaced-Review Study Tracker</p>
         </div>
-        <button className="btn-secondary" onClick={() => { setQuizMode(!quizMode); setQuizIndex(0); }}>
-          {quizMode ? 'Exit Quiz Mode' : 'Start Quiz Mode'}
-        </button>
+        <div className="header-actions">
+          <button
+            className="btn-secondary"
+            onClick={() => {
+              setQuizMode(!quizMode);
+              setQuizIndex(0);
+            }}
+          >
+            {quizMode ? 'Exit Quiz Mode' : 'Start Quiz Mode'}
+          </button>
+        </div>
       </header>
 
       <div className="progress-card">
