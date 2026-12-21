@@ -1,16 +1,23 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+StudyPulse
+StudyPulse is a flashcard web app for revising technical subjects. Users can add study flashcards, organise them by topic, and track their mastery progress as they revise.
+Live demo: https://studypulse-rust.vercel.app/
+Features
+Add new study flashcards
+Flashcards organised by topics such as DBMS, React, and Algorithms
+Mastery progress tracking for completed cards
+Flashcard data saved in the browser using LocalStorage
+Responsive interface for studying on different screen sizes
+Tech Stack
+React.js
+JavaScript
+Vite
+CSS3
+LocalStorage
+Run Locally
+```bash
+npm install
+npm run dev
+```
+Author
+Ishwari Raykar  
+GitHub: https://github.com/Ishwari20-star
